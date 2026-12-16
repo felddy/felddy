@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) - An easy-to-deploy containerized Foundry Virtual Tabletop server. (2 days ago)
-- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) - reusable workflows for GitHub Actions (2 days ago)
-- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) - Docker container for WeeWx weather station server (3 days ago)
-- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) - Publishes WeeWX weather stations as devices in Home Assistant (6 days ago)
-- [felddy/claude-plugins](https://github.com/felddy/claude-plugins) - felddy&#39;s Claude Code plugin marketplace — pinned, reviewed, runbooked (1 week ago)
+- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) - reusable workflows for GitHub Actions (1 day ago)
+- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) - An easy-to-deploy containerized Foundry Virtual Tabletop server. (3 days ago)
+- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) - Docker container for WeeWx weather station server (4 days ago)
+- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) - Publishes WeeWX weather stations as devices in Home Assistant (1 week ago)
+- [felddy/claudeaux-claude-plugin](https://github.com/felddy/claudeaux-claude-plugin) - Claudeaux (they/them) — a swamp-seasoned Claude: persona plugin, GitHub App identity, and a little lagniappe (1 week ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,8 +18,8 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.2](https://github.com/cisagov/gatherer/releases/tag/v3.0.2), 1 day ago) - Gather domains as a precursor to scanning
-- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v7.0.1](https://github.com/felddy/reusable-workflows/releases/tag/v7.0.1), 3 days ago) - reusable workflows for GitHub Actions
+- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.3-rc.1](https://github.com/cisagov/gatherer/releases/tag/v3.0.3-rc.1), 1 day ago) - Gather domains as a precursor to scanning
+- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v7.0.1](https://github.com/felddy/reusable-workflows/releases/tag/v7.0.1), 4 days ago) - reusable workflows for GitHub Actions
 - [felddy/claudeaux-claude-plugin](https://github.com/felddy/claudeaux-claude-plugin) ([v0.2.0](https://github.com/felddy/claudeaux-claude-plugin/releases/tag/v0.2.0), 1 week ago) - Claudeaux (they/them) — a swamp-seasoned Claude: persona plugin, GitHub App identity, and a little lagniappe
 - [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) ([v1.3.3](https://github.com/felddy/weewx-home-assistant/releases/tag/v1.3.3), 1 week ago) - Publishes WeeWX weather stations as devices in Home Assistant
 - [felddy/weewx-docker](https://github.com/felddy/weewx-docker) ([v5.6.0](https://github.com/felddy/weewx-docker/releases/tag/v5.6.0), 1 week ago) - Docker container for WeeWx weather station server
