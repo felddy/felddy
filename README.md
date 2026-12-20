@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [felddy/prusa-connect-container](https://github.com/felddy/prusa-connect-container) - Unofficial hardened, multi-arch container images for Prusa Connect, built from upstream release sources with SBOMs and SLSA provenance (1 day ago)
 - [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) - An easy-to-deploy containerized Foundry Virtual Tabletop server. (1 day ago)
 - [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) - reusable workflows for GitHub Actions (1 day ago)
-- [felddy/prusa-connect-container](https://github.com/felddy/prusa-connect-container) - Unofficial hardened, multi-arch container images for Prusa Connect, built from upstream release sources with SBOMs and SLSA provenance (3 days ago)
-- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) - Docker container for WeeWx weather station server (3 days ago)
-- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) - Publishes WeeWX weather stations as devices in Home Assistant (3 days ago)
+- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) - Docker container for WeeWx weather station server (4 days ago)
+- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) - Publishes WeeWX weather stations as devices in Home Assistant (4 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,11 +18,11 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v8.1.0](https://github.com/felddy/reusable-workflows/releases/tag/v8.1.0), 1 day ago) - reusable workflows for GitHub Actions
-- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) ([v14.371.1](https://github.com/felddy/foundryvtt-docker/releases/tag/v14.371.1), 3 days ago) - An easy-to-deploy containerized Foundry Virtual Tabletop server.
-- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) ([v5.6.1](https://github.com/felddy/weewx-docker/releases/tag/v5.6.1), 3 days ago) - Docker container for WeeWx weather station server
-- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) ([v1.3.4](https://github.com/felddy/weewx-home-assistant/releases/tag/v1.3.4), 3 days ago) - Publishes WeeWX weather stations as devices in Home Assistant
-- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.3-rc.1](https://github.com/cisagov/gatherer/releases/tag/v3.0.3-rc.1), 4 days ago) - Gather domains as a precursor to scanning
+- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v8.2.1](https://github.com/felddy/reusable-workflows/releases/tag/v8.2.1), 1 day ago) - reusable workflows for GitHub Actions
+- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) ([v14.371.1](https://github.com/felddy/foundryvtt-docker/releases/tag/v14.371.1), 4 days ago) - An easy-to-deploy containerized Foundry Virtual Tabletop server.
+- [felddy/weewx-docker](https://github.com/felddy/weewx-docker) ([v5.6.1](https://github.com/felddy/weewx-docker/releases/tag/v5.6.1), 4 days ago) - Docker container for WeeWx weather station server
+- [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) ([v1.3.4](https://github.com/felddy/weewx-home-assistant/releases/tag/v1.3.4), 4 days ago) - Publishes WeeWX weather stations as devices in Home Assistant
+- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.3-rc.1](https://github.com/cisagov/gatherer/releases/tag/v3.0.3-rc.1), 5 days ago) - Gather domains as a precursor to scanning
 
 #### ❤️ Latest sponsors
 - [Deniz Laun](https://github.com/Hydroxi) (6 months ago)
