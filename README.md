@@ -2,11 +2,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) - An easy-to-deploy containerized Foundry Virtual Tabletop server. (1 day ago)
+- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) - reusable workflows for GitHub Actions (1 day ago)
 - [cisagov/cyhy-enrollment](https://github.com/cisagov/cyhy-enrollment) - CyHy self-enrollment application: form, API, and schema (1 day ago)
-- [cisagov/cool-accounts-cyhy-tf-root](https://github.com/cisagov/cool-accounts-cyhy-tf-root) - Terraform code to configure Cyber Hygiene (CyHy) accounts for the COOL. (2 days ago)
-- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) - reusable workflows for GitHub Actions (2 days ago)
-- [cisagov/cyhy-eks-tf-root](https://github.com/cisagov/cyhy-eks-tf-root) - Terraform root module for the CyHy EKS platform (3 days ago)
-- [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) - An easy-to-deploy containerized Foundry Virtual Tabletop server. (4 days ago)
+- [cisagov/cool-accounts-cyhy-tf-root](https://github.com/cisagov/cool-accounts-cyhy-tf-root) - Terraform code to configure Cyber Hygiene (CyHy) accounts for the COOL. (3 days ago)
+- [cisagov/cyhy-eks-tf-root](https://github.com/cisagov/cyhy-eks-tf-root) - Terraform root module for the CyHy EKS platform (4 days ago)
 
 #### 👨‍💻 Repositories I created recently
 
@@ -18,8 +18,8 @@
 
 #### 🚀 Latest releases I've contributed to
 
-- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.3](https://github.com/cisagov/gatherer/releases/tag/v3.0.3), 1 day ago) - Gather domains as a precursor to scanning
-- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v8.2.1](https://github.com/felddy/reusable-workflows/releases/tag/v8.2.1), 4 days ago) - reusable workflows for GitHub Actions
+- [felddy/reusable-workflows](https://github.com/felddy/reusable-workflows) ([v8.2.2](https://github.com/felddy/reusable-workflows/releases/tag/v8.2.2), 1 day ago) - reusable workflows for GitHub Actions
+- [cisagov/gatherer](https://github.com/cisagov/gatherer) ([v3.0.3](https://github.com/cisagov/gatherer/releases/tag/v3.0.3), 2 days ago) - Gather domains as a precursor to scanning
 - [felddy/foundryvtt-docker](https://github.com/felddy/foundryvtt-docker) ([v14.371.1](https://github.com/felddy/foundryvtt-docker/releases/tag/v14.371.1), 1 week ago) - An easy-to-deploy containerized Foundry Virtual Tabletop server.
 - [felddy/weewx-docker](https://github.com/felddy/weewx-docker) ([v5.6.1](https://github.com/felddy/weewx-docker/releases/tag/v5.6.1), 1 week ago) - Docker container for WeeWx weather station server
 - [felddy/weewx-home-assistant](https://github.com/felddy/weewx-home-assistant) ([v1.3.4](https://github.com/felddy/weewx-home-assistant/releases/tag/v1.3.4), 1 week ago) - Publishes WeeWX weather stations as devices in Home Assistant
